@@ -7,7 +7,8 @@
 Given a molecule with $N$ atoms located at centers $\vec{x}_i \in \mathbb{R}^3$ with radii $r_i$, the Gaussian molecular surface is defined as the level set:
 
 $$
-\{\vec{x} \in \mathbb{R}^3 : \varphi(\vec{x}) = c\}, \qquad \varphi(\vec{x}) = \sum_{i=1}^{N} \exp\left(-D\left(\Vert{}\vec{x} - \vec{x}_i\Vert{}^2 - r_i^2\right)\right)
+\left\{ \vec{x} \in \mathbb{R}^3 : \varphi(\vec{x}) = c \right\}, \qquad
+\varphi(\vec{x}) = \sum_{i=1}^{N} \exp\left(-D\left(\Vert \vec{x} - \vec{x}_i \Vert^2 - r_i^2\right)\right)
 $$
 
 where $D$ is the Gaussian kernel decay rate and $c$ is the isovalue controlling the enclosed molecular volume.
